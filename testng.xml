@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="QA Brains Automation Suite" configfailurepolicy="continue">
+
+	<listeners>
+		<listener class-name="listeners.RetryListener"/>
+		<listener class-name="listeners.ExtentReportListener"/>
+	</listeners>
+
+	<test name="Smoke - Main User Flows">
+		<classes>
+			<class name="tests.LoginTest"/>
+			<class name="tests.LoginNegativeTest"/>
+			<class name="tests.RegistrationTest"/>
+			<class name="tests.FormSubmissionTest"/>
+			<class name="tests.DragDropTest"/>
+		</classes>
+	</test>
+
+	<test name="Validation - Practice Forms">
+		<classes>
+			<class name="tests.LoginValidationTest"/>
+			<class name="tests.RegistrationValidationTest"/>
+			<class name="tests.ForgotPasswordTest"/>
+			<class name="tests.FormSubmissionValidationTest"/>
+			<class name="tests.DragDropBehaviourTest"/>
+		</classes>
+	</test>
+
+	<test name="E-Commerce Site">
+		<classes>
+			<class name="tests.EcommerceLoginTest"/>
+			<class name="tests.EcommerceShopTest"/>
+			<class name="tests.EcommerceProductsTest"/>
+			<class name="tests.EcommerceProductDetailsTest"/>
+			<class name="tests.EcommerceFavoritesTest"/>
+			<class name="tests.EcommerceCartTest"/>
+			<class name="tests.EcommerceCheckoutTest"/>
+		</classes>
+	</test>
+
+</suite>
